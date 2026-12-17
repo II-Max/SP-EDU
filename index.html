@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VocabStudio — Ôn tập từ vựng theo nhóm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebarBackdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Điều hướng nhóm từ vựng">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">V</div>
+          <div>
+            <h1 class="brand-title">VocabStudio</h1>
+            <p class="brand-subtitle">276 từ · 6 nhóm · 15 cụm</p>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng thanh bên">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Overall Progress Card -->
+      <div class="overall-progress">
+        <div class="progress-row">
+          <span class="progress-label">Tiến độ tổng thể</span>
+          <span id="overallProgressText" class="progress-value">0 / 276 (0%)</span>
+        </div>
+        <div class="progress-track">
+          <div id="overallProgressBar" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <!-- Quick Filters -->
+      <div class="nav-section">
+        <div class="nav-section-title">Tổng quan</div>
+        <button class="nav-item active" data-scope-type="all" data-scope-id="all">
+          <span class="nav-item-label">
+            <span class="nav-icon" aria-hidden="true">📚</span>
+            <span>Tất cả từ vựng</span>
+          </span>
+          <span id="countAll" class="nav-badge">276</span>
+        </button>
+        <button class="nav-item" data-scope-type="unmastered" data-scope-id="unmastered">
+          <span class="nav-item-label">
+            <span class="nav-icon" aria-hidden="true">🎯</span>
+            <span>Chưa thuộc</span>
+          </span>
+          <span id="countUnmastered" class="nav-badge">276</span>
+        </button>
+        <button class="nav-item" data-scope-type="starred" data-scope-id="starred">
+          <span class="nav-item-label">
+            <span class="nav-icon" aria-hidden="true">⭐</span>
+            <span>Đánh dấu sao</span>
+          </span>
+          <span id="countStarred" class="nav-badge">0</span>
+        </button>
+      </div>
+
+      <!-- Groups & Clusters Tree -->
+      <div class="nav-section nav-groups-wrapper">
+        <div class="nav-section-title">Các nhóm từ vựng</div>
+        <nav id="groupNavList" class="group-nav-list"></nav>
+      </div>
+
+      <div class="sidebar-footer">
+        <button id="exportDataBtn" class="footer-btn" title="Xuất tiến độ ra JSON">Xuất tiến độ</button>
+        <button id="resetProgressBtn" class="footer-btn danger" title="Đặt lại toàn bộ tiến độ">Đặt lại</button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <!-- Top Header -->
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Mở danh sách nhóm">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+          </button>
+          <div class="scope-heading">
+            <div class="scope-breadcrumb" id="scopeBreadcrumb">Toàn bộ kho từ vựng</div>
+            <h2 id="scopeTitle" class="scope-title">Tất cả từ vựng</h2>
+          </div>
+        </div>
+
+        <div class="top-bar-right">
+          <div class="search-box">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="search" id="globalSearchInput" placeholder="Tìm từ Anh hoặc nghĩa Việt..." autocomplete="off" />
+          </div>
+
+          <button id="voiceToggleBtn" class="pill-btn" title="Chuyển giọng đọc Anh - Mỹ / Anh - Anh">
+            🔊 <span id="voiceLabel">US</span>
+          </button>
+
+          <button id="themeToggleBtn" class="icon-btn" title="Chuyển chế độ Sáng / Tối" aria-label="Chuyển chế độ Sáng / Tối">
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Scope Stats & Mode Tabs -->
+      <div class="toolbar-bar">
+        <div class="mode-tabs" role="tablist" aria-label="Chế độ ôn tập">
+          <button class="mode-tab active" role="tab" data-mode="list" aria-selected="true">
+            <span>📋</span> Danh sách
+          </button>
+          <button class="mode-tab" role="tab" data-mode="flashcards" aria-selected="false">
+            <span>🃏</span> Flashcards
+          </button>
+          <button class="mode-tab" role="tab" data-mode="quiz" aria-selected="false">
+            <span>✅</span> Trắc nghiệm
+          </button>
+          <button class="mode-tab" role="tab" data-mode="typing" aria-selected="false">
+            <span>⌨️</span> Gõ từ
+          </button>
+          <button class="mode-tab" role="tab" data-mode="writing" aria-selected="false">
+            <span>✍️</span> Luyện Writing
+          </button>
+        </div>
+
+        <div class="scope-stats">
+          <span class="stat-chip" id="scopeProgressChip">0 / 276 đã thuộc</span>
+        </div>
+      </div>
+
+      <!-- Dynamic Mode Content -->
+      <section id="workspaceContent" class="workspace-content" aria-live="polite"></section>
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
