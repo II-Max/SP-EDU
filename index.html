@@ -21,7 +21,7 @@
           <div class="brand-logo" aria-hidden="true">V</div>
           <div>
             <h1 class="brand-title">VocabStudio</h1>
-            <p class="brand-subtitle">276 từ · 6 nhóm · 15 cụm</p>
+            <p id="brandSubtitle" class="brand-subtitle">281 từ · 6 nhóm · 15 cụm</p>
           </div>
         </div>
         <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Đóng thanh bên">
@@ -33,7 +33,7 @@
       <div class="overall-progress">
         <div class="progress-row">
           <span class="progress-label">Tiến độ tổng thể</span>
-          <span id="overallProgressText" class="progress-value">0 / 276 (0%)</span>
+          <span id="overallProgressText" class="progress-value">0 / 281 (0%)</span>
         </div>
         <div class="progress-track">
           <div id="overallProgressBar" class="progress-fill" style="width: 0%"></div>
@@ -48,14 +48,14 @@
             <span class="nav-icon" aria-hidden="true">📚</span>
             <span>Tất cả từ vựng</span>
           </span>
-          <span id="countAll" class="nav-badge">276</span>
+          <span id="countAll" class="nav-badge">281</span>
         </button>
         <button class="nav-item" data-scope-type="unmastered" data-scope-id="unmastered">
           <span class="nav-item-label">
             <span class="nav-icon" aria-hidden="true">🎯</span>
             <span>Chưa thuộc</span>
           </span>
-          <span id="countUnmastered" class="nav-badge">276</span>
+          <span id="countUnmastered" class="nav-badge">281</span>
         </button>
         <button class="nav-item" data-scope-type="starred" data-scope-id="starred">
           <span class="nav-item-label">
@@ -64,6 +64,16 @@
           </span>
           <span id="countStarred" class="nav-badge">0</span>
         </button>
+        <div class="part-quick-row">
+          <button class="nav-item part-pill-nav" data-scope-type="part" data-scope-id="Part 1">
+            <span>📘 Part 1</span>
+            <span id="countPart1" class="nav-badge">0</span>
+          </button>
+          <button class="nav-item part-pill-nav" data-scope-type="part" data-scope-id="Part 2">
+            <span>📗 Part 2</span>
+            <span id="countPart2" class="nav-badge">0</span>
+          </button>
+        </div>
       </div>
 
       <!-- Groups & Clusters Tree -->
@@ -129,7 +139,7 @@
         </div>
 
         <div class="scope-stats">
-          <span class="stat-chip" id="scopeProgressChip">0 / 276 đã thuộc</span>
+          <span class="stat-chip" id="scopeProgressChip">0 / 281 đã thuộc</span>
         </div>
       </div>
 

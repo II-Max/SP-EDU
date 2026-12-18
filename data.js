@@ -18,7 +18,22 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "cử chỉ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "cử chỉ"
+              }
+            ],
+            "parts": [
+              "Part 1",
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-2",
@@ -26,15 +41,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "phát ngôn, lời nói",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "phát ngôn, lời nói"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1A-3",
             "word": "convey",
             "pos": "v",
-            "meaning": "truyền đạt",
+            "meaning": "truyền đạt, truyền tải",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "truyền đạt, truyền tải"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1A-4",
@@ -42,7 +85,22 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "ngụ ý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "ngụ ý"
+              }
+            ],
+            "parts": [
+              "Part 1",
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-5",
@@ -50,39 +108,116 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "châm biếm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "châm biếm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1A-6",
             "word": "blur",
-            "pos": "v/adj",
-            "meaning": "làm mờ / mờ",
+            "pos": "v / adj",
+            "meaning": "(v) làm cho mờ; (adj) mờ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v",
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "làm cho mờ"
+              },
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mờ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1A-7",
             "word": "string together",
             "pos": "v",
-            "meaning": "xâu chuỗi lại, kết nối",
+            "meaning": "xâu chuỗi lại với nhau, kết nối",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "xâu chuỗi lại với nhau, kết nối"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-8",
             "word": "cues",
             "pos": "n",
-            "meaning": "tín hiệu, gợi ý",
+            "meaning": "tính hiệu, gợi ý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tính hiệu, gợi ý"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-9",
             "word": "nonsense",
             "pos": "n",
-            "meaning": "lời vô lý, vô nghĩa",
+            "meaning": "lời nói vô lý, vô nghĩa",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "lời nói vô lý, vô nghĩa"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-10",
@@ -90,15 +225,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "tinh tế, tế nhị",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "tinh tế, tế nhị"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-11",
             "word": "manner",
             "pos": "n",
-            "meaning": "cách, thái độ",
+            "meaning": "cách, lối, dáng vẻ, thái độ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "cách, lối, dáng vẻ, thái độ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-12",
@@ -106,7 +269,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "cú nhấp chuột",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "cú nhấp chuột"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-13",
@@ -114,15 +291,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "đầu vào",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "đầu vào"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-14",
             "word": "output",
             "pos": "n",
-            "meaning": "đầu ra",
+            "meaning": "sản lượng, đầu ra",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sản lượng, đầu ra"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-15",
@@ -130,7 +335,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "dao động, rung",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "dao động, rung"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-16",
@@ -138,7 +357,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "co lại, thắt lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "co lại, thắt lại"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1A-17",
@@ -146,7 +379,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "thuộc về sinh lý học",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thuộc về sinh lý học"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           }
         ]
       },
@@ -154,7 +401,7 @@ const VOCAB_DATA = [
         "id": "cluster-1B",
         "code": "1B",
         "title": "Nhận thức, Tư duy & Phân tích",
-        "expectedCount": 20,
+        "expectedCount": 22,
         "writingPrompt": "Viết đoạn nghị luận về việc năng lực (*competence*) của con người là bẩm sinh (*innate*) hay bắt nguồn từ rèn luyện thực tế (*empirical*)",
         "words": [
           {
@@ -163,7 +410,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "nhận thức",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nhận thức"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-2",
@@ -171,15 +432,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "thuộc về nhận thức, tư duy",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thuộc về nhận thức, tư duy"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1B-3",
             "word": "perception",
             "pos": "n",
-            "meaning": "cách nhìn nhận",
+            "meaning": "nhận thức, cách nhìn nhận",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nhận thức, cách nhìn nhận"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-4",
@@ -187,7 +476,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự nắm bắt, hiểu biết",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự nắm bắt, hiểu biết"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-5",
@@ -195,7 +498,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự phân biệt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự phân biệt"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-6",
@@ -203,15 +520,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự phân loại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự phân loại"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-7",
             "word": "systematic",
             "pos": "adj",
-            "meaning": "có hệ thống",
+            "meaning": "một cách hệ thống",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "một cách hệ thống"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-8",
@@ -219,31 +564,88 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "so sánh, tương đối",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "so sánh, tương đối"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-9",
             "word": "empirical",
             "pos": "adj",
-            "meaning": "theo kinh nghiệm, thực tế",
+            "meaning": "theo kinh nghiệm, thực tiễn, theo thực tế",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "theo kinh nghiệm, thực tiễn, theo thực tế"
+              }
+            ],
+            "parts": [
+              "Part 2",
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-10",
             "word": "innate",
             "pos": "adj",
-            "meaning": "bẩm sinh",
+            "meaning": "bẩm sinh, thiên phú",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "bẩm sinh, thiên phú"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1B-11",
             "word": "competence",
             "pos": "n",
-            "meaning": "năng lực",
+            "meaning": "năng lực, khả năng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "năng lực, khả năng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-12",
@@ -251,7 +653,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự phức tạp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự phức tạp"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-13",
@@ -259,7 +675,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "có thể đo lường được",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "có thể đo lường được"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-14",
@@ -267,15 +697,43 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "thay phiên, thay thế",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "thay phiên, thay thế"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-15",
             "word": "stem from",
             "pos": "v",
-            "meaning": "bắt nguồn từ",
+            "meaning": "bắt nguồn từ, xuất phát từ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "bắt nguồn từ, xuất phát từ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-16",
@@ -283,15 +741,43 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "bắt nguồn từ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "bắt nguồn từ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1B-17",
             "word": "presume",
             "pos": "v",
-            "meaning": "cho là, coi như",
+            "meaning": "cho là, coi như là",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "cho là, coi như là"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1B-18",
@@ -299,7 +785,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "chỉ ra, biểu thị",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "chỉ ra, biểu thị"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1B-19",
@@ -307,14 +807,86 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "đồng ý, tán thành",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "đồng ý, tán thành"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1B-20",
             "word": "account for",
             "pos": "v",
-            "meaning": "chiếm, giải thích cho",
+            "meaning": "chiếm; giải thích cho; tính toán đến",
             "note": "",
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "chiếm; giải thích cho; tính toán đến"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
+          },
+          {
+            "id": "cluster-1B-21",
+            "word": "concede",
+            "pos": "v",
+            "posList": [
+              "v"
+            ],
+            "meaning": "chấp nhận, thừa nhận",
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "chấp nhận, thừa nhận"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ],
+            "note": "Bổ sung từ file Excel TRS501",
+            "altForms": []
+          },
+          {
+            "id": "cluster-1B-22",
+            "word": "relevant",
+            "pos": "adj",
+            "posList": [
+              "adj"
+            ],
+            "meaning": "thích hợp, có liên quan",
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thích hợp, có liên quan"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ],
+            "note": "Bổ sung từ file Excel TRS501",
             "altForms": []
           }
         ]
@@ -323,56 +895,142 @@ const VOCAB_DATA = [
         "id": "cluster-1C",
         "code": "1C",
         "title": "Quy chuẩn, Giới hạn & Điều kiện",
-        "expectedCount": 19,
+        "expectedCount": 20,
         "writingPrompt": "Viết về các rào cản (*constraints, taboo*) và những yếu tố bổ trợ (*complementary*) giúp xã hội cởi mở hơn",
         "words": [
           {
             "id": "cluster-1C-1",
             "word": "myth",
             "pos": "n",
-            "meaning": "điều nhiều người tin nhưng không có thật",
+            "meaning": "một điều mà nhiều người tin, nhưng không phải sự thật",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "một điều mà nhiều người tin, nhưng không phải sự thật"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1C-2",
             "word": "mythical",
             "pos": "adj",
-            "meaning": "mang tính huyền thoại/không đúng sự thật",
+            "meaning": "nhiều người tin mà không đúng sự thật",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "nhiều người tin mà không đúng sự thật"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1C-3",
             "word": "taboo",
-            "pos": "n/adj",
+            "pos": "n / adj",
             "meaning": "cấm kỵ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n",
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n",
+                  "adj"
+                ],
+                "meaning": "cấm kỵ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1C-4",
             "word": "universal",
             "pos": "adj",
-            "meaning": "phổ biến, toàn cầu",
+            "meaning": "toàn cầu, phổ biến",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "toàn cầu, phổ biến"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-5",
             "word": "mainstream",
             "pos": "adj",
-            "meaning": "xu hướng chính thống",
+            "meaning": "xu hướng, chính thống",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "xu hướng, chính thống"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-6",
             "word": "adherents",
             "pos": "n",
-            "meaning": "người ủng hộ, tín đồ",
+            "meaning": "tín đồ, người ủng hộ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tín đồ, người ủng hộ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-7",
@@ -380,7 +1038,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "chuyên quyền, độc đoán",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "chuyên quyền, độc đoán"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-8",
@@ -388,23 +1060,65 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "rộng lớn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "rộng lớn"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-9",
             "word": "iffy",
             "pos": "adj",
-            "meaning": "không chắc chắn",
+            "meaning": "không chắc chắn, không ổn định",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "không chắc chắn, không ổn định"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-10",
             "word": "constraints",
             "pos": "n",
-            "meaning": "sự ràng buộc",
+            "meaning": "sự hạn chế, ràng buộc",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự hạn chế, ràng buộc"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-11",
@@ -412,7 +1126,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự hạn chế",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự hạn chế"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-12",
@@ -420,7 +1148,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự cô lập",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự cô lập"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-13",
@@ -428,7 +1170,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "ranh giới",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "ranh giới"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-14",
@@ -436,7 +1192,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "bổ sung",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "bổ sung"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-15",
@@ -444,23 +1214,65 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "trước khi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "trước khi"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-16",
             "word": "facilitate",
             "pos": "v",
-            "meaning": "tạo điều kiện",
+            "meaning": "tạo điều kiện, hỗ trợ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "tạo điều kiện, hỗ trợ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-1C-17",
             "word": "enable",
             "pos": "v",
-            "meaning": "cho phép, làm cho có thể",
+            "meaning": "làm cho có thể, cho phép ai làm gì",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "làm cho có thể, cho phép ai làm gì"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-18",
@@ -468,7 +1280,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "đảm bảo",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "đảm bảo"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-1C-19",
@@ -476,6 +1302,42 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "phương tiện",
             "note": "",
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "phương tiện"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
+          },
+          {
+            "id": "cluster-1C-20",
+            "word": "intersection",
+            "pos": "n",
+            "posList": [
+              "n"
+            ],
+            "meaning": "ngã tư, giao lộ, chỗ giao nhau",
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "ngã tư, giao lộ, chỗ giao nhau"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ],
+            "note": "Bổ sung từ file Excel TRS501",
             "altForms": []
           }
         ]
@@ -492,7 +1354,7 @@ const VOCAB_DATA = [
         "id": "cluster-2A",
         "code": "2A",
         "title": "Vận hành & Chiến lược doanh nghiệp",
-        "expectedCount": 21,
+        "expectedCount": 22,
         "writingPrompt": "Viết về cách một công ty nâng cao năng suất (*productivity*) và giữ chân nhân viên (*turnover, loyalties*) thông qua văn hóa toàn diện (*inclusive*)",
         "words": [
           {
@@ -501,15 +1363,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "người điều hành",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "người điều hành"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-2",
             "word": "initiatives",
             "pos": "n",
-            "meaning": "sáng kiến",
+            "meaning": "sáng kiến, khả năng phán đoán",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sáng kiến, khả năng phán đoán"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-3",
@@ -517,7 +1407,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "đặt mục tiêu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "đặt mục tiêu"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-4",
@@ -525,15 +1429,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "nhà cung cấp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nhà cung cấp"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-5",
             "word": "turnover",
             "pos": "n",
-            "meaning": "doanh thu / số người nghỉ việc",
+            "meaning": "doanh thu, số người nghỉ việc",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "doanh thu, số người nghỉ việc"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-6",
@@ -541,23 +1473,65 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự tiêu thụ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự tiêu thụ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-7",
             "word": "productivity",
             "pos": "n",
-            "meaning": "năng suất",
+            "meaning": "sản lượng, năng suất",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sản lượng, năng suất"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-8",
             "word": "promote",
             "pos": "v",
-            "meaning": "thúc đẩy, thăng chức",
+            "meaning": "thúc đẩy, quảng bá; đề bạt, thăng chức",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "thúc đẩy, quảng bá; đề bạt, thăng chức"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-9",
@@ -565,23 +1539,65 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "ưu tiên",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "ưu tiên"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-10",
             "word": "commitment",
             "pos": "n",
-            "meaning": "sự cam kết",
+            "meaning": "sự cam kết, sự tận tâm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự cam kết, sự tận tâm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-11",
             "word": "dedicated",
             "pos": "adj",
-            "meaning": "tận tâm",
+            "meaning": "tận tâm, cống hiến",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "tận tâm, cống hiến"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-12",
@@ -589,7 +1605,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "chuyên tâm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "chuyên tâm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-13",
@@ -597,15 +1627,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "toàn diện, bao gồm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "toàn diện, bao gồm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-14",
             "word": "reputations",
             "pos": "n",
-            "meaning": "danh tiếng, thương hiệu",
+            "meaning": "danh tiếng; thương hiệu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "danh tiếng; thương hiệu"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-15",
@@ -613,15 +1671,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "lòng trung thành",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "lòng trung thành"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-16",
             "word": "retirement",
             "pos": "n",
-            "meaning": "sự giải nghệ/nghỉ hưu",
+            "meaning": "sự giải nghệ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự giải nghệ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2A-17",
@@ -629,7 +1715,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "dễ mua bán",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "dễ mua bán"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-2A-18",
@@ -637,7 +1737,21 @@ const VOCAB_DATA = [
             "pos": "phrase",
             "meaning": "đang trong quá trình thực hiện",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "phrase"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "phrase"
+                ],
+                "meaning": "đang trong quá trình thực hiện"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-2A-19",
@@ -645,7 +1759,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "nền tảng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nền tảng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-2A-20",
@@ -653,7 +1781,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "tham vọng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "tham vọng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-2A-21",
@@ -661,6 +1803,42 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "tiến hành",
             "note": "",
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "tiến hành"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
+          },
+          {
+            "id": "cluster-2A-22",
+            "word": "capacity",
+            "pos": "n",
+            "posList": [
+              "n"
+            ],
+            "meaning": "năng lực, khả năng tiếp thu, năng suất",
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "năng lực, khả năng tiếp thu, năng suất"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ],
+            "note": "Bổ sung từ file Excel TRS501",
             "altForms": []
           }
         ]
@@ -676,9 +1854,23 @@ const VOCAB_DATA = [
             "id": "cluster-2B-1",
             "word": "principles",
             "pos": "n",
-            "meaning": "nguyên tắc",
+            "meaning": "nguyên tắc, nguyên lý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nguyên tắc, nguyên lý"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-2",
@@ -686,7 +1878,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tình huống khó xử",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tình huống khó xử"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-3",
@@ -694,7 +1900,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "phản đối",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "phản đối"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-4",
@@ -702,15 +1922,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự vi phạm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự vi phạm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-5",
             "word": "defect",
             "pos": "n",
-            "meaning": "sai sót, lỗi",
+            "meaning": "sai sót, khuyết điểm, lỗi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sai sót, khuyết điểm, lỗi"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-6",
@@ -718,47 +1966,131 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự sụp đổ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự sụp đổ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-7",
             "word": "repercussions",
             "pos": "n",
-            "meaning": "hậu quả",
+            "meaning": "hậu quả, ảnh hưởng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "hậu quả, ảnh hưởng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-8",
             "word": "implications",
             "pos": "n",
-            "meaning": "ẩn ý, hệ lụy",
+            "meaning": "ẩn ý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "ẩn ý"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-9",
             "word": "substandard",
             "pos": "adj",
-            "meaning": "dưới tiêu chuẩn",
+            "meaning": "dưới tiêu chuẩn, không đạt tiêu chuẩn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "dưới tiêu chuẩn, không đạt tiêu chuẩn"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-10",
             "word": "inferior",
             "pos": "adj",
-            "meaning": "kém hơn",
+            "meaning": "kém hơn, thua kém",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "kém hơn, thua kém"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-11",
             "word": "superiority",
             "pos": "n",
-            "meaning": "sự vượt trội",
+            "meaning": "sự vượt trội, ưu việt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự vượt trội, ưu việt"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-12",
@@ -766,7 +2098,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "mang lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "mang lại"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-13",
@@ -774,31 +2120,87 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "chính, chủ yếu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "chính, chủ yếu"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-14",
             "word": "substantial",
             "pos": "adj",
-            "meaning": "đáng kể",
+            "meaning": "đáng kể, quan trọng, có giá trị",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "đáng kể, quan trọng, có giá trị"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-15",
             "word": "staggering",
             "pos": "adj",
-            "meaning": "đáng kinh ngạc",
+            "meaning": "đáng kinh ngạc, làm sửng sốt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "đáng kinh ngạc, làm sửng sốt"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-16",
             "word": "ultimately",
             "pos": "adv",
-            "meaning": "cuối cùng",
+            "meaning": "cuối cùng, sau cùng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "cuối cùng, sau cùng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-2B-17",
@@ -806,15 +2208,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự quan liêu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự quan liêu"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-2B-18",
             "word": "diversity",
             "pos": "n",
-            "meaning": "sự đa dạng",
+            "meaning": "sự đa dạng, phong phú",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự đa dạng, phong phú"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       }
@@ -837,9 +2267,23 @@ const VOCAB_DATA = [
             "id": "cluster-3A-1",
             "word": "feminine",
             "pos": "adj",
-            "meaning": "nữ tính",
+            "meaning": "nữ tính, thuộc về phụ nữ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "nữ tính, thuộc về phụ nữ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-2",
@@ -847,7 +2291,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "thuộc về nam giới",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thuộc về nam giới"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-3",
@@ -855,7 +2313,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "phân biệt giới tính",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "phân biệt giới tính"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-4",
@@ -863,7 +2335,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "khuôn mẫu, định kiến",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "khuôn mẫu, định kiến"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-5",
@@ -871,7 +2357,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "nét tính cách",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nét tính cách"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-6",
@@ -879,15 +2379,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "xu hướng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "xu hướng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-7",
             "word": "perspective",
             "pos": "n",
-            "meaning": "quan điểm",
+            "meaning": "quan điểm, cách nhìn nhận",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "quan điểm, cách nhìn nhận"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-8",
@@ -895,15 +2423,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "chiều, góc độ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "chiều, góc độ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-9",
             "word": "expectations",
             "pos": "n",
-            "meaning": "sự mong đợi",
+            "meaning": "sự mong đợi, mong đợi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự mong đợi, mong đợi"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-10",
@@ -911,7 +2467,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự đúng giờ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự đúng giờ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-11",
@@ -919,7 +2489,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "vô hình",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "vô hình"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-12",
@@ -927,15 +2511,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "rõ ràng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "rõ ràng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-13",
             "word": "underlying",
             "pos": "adj",
-            "meaning": "tiềm ẩn",
+            "meaning": "tiềm ẩn, nằm dưới",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "tiềm ẩn, nằm dưới"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-14",
@@ -943,15 +2555,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "cứng rắn, khó khăn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "cứng rắn, khó khăn"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3A-15",
             "word": "fit in",
             "pos": "v",
-            "meaning": "hòa nhập",
+            "meaning": "phù hợp với, hòa nhập với",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "phù hợp với, hòa nhập với"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       },
@@ -968,7 +2608,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự không chắc chắn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự không chắc chắn"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-2",
@@ -976,7 +2630,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự ổn định",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự ổn định"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-3",
@@ -984,15 +2652,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "ác cảm, sự ghét",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "ác cảm, sự ghét"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-4",
             "word": "ambiguity",
             "pos": "n",
-            "meaning": "sự mơ hồ",
+            "meaning": "sự mơ hồ, tối nghĩa",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự mơ hồ, tối nghĩa"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-5",
@@ -1000,7 +2696,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "nghiêm khắc",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "nghiêm khắc"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-6",
@@ -1008,15 +2718,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "định mệnh",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "định mệnh"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-7",
             "word": "optimism",
-            "pos": "adj/n",
+            "pos": "adj",
             "meaning": "sự lạc quan",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "sự lạc quan"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-8",
@@ -1024,7 +2762,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "bi quan",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "bi quan"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-9",
@@ -1032,7 +2784,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "phổ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "phổ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-10",
@@ -1040,7 +2806,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "theo đuổi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "theo đuổi"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-11",
@@ -1048,23 +2828,65 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "khiêm tốn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "khiêm tốn"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-12",
             "word": "devotion",
             "pos": "n",
-            "meaning": "sự cống hiến",
+            "meaning": "sự cống hiến, tận tâm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự cống hiến, tận tâm"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-13",
             "word": "quest",
             "pos": "n",
-            "meaning": "nhiệm vụ, sự tìm kiếm",
+            "meaning": "sự tìm kiếm, nhiệm vụ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự tìm kiếm, nhiệm vụ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-14",
@@ -1072,7 +2894,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "học thuyết",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "học thuyết"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-15",
@@ -1080,15 +2916,43 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "tuyên bố, ra lệnh",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "tuyên bố, ra lệnh"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-16",
             "word": "bizarre",
             "pos": "adj",
-            "meaning": "kỳ quái",
+            "meaning": "kỳ quái, lạ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "kỳ quái, lạ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-17",
@@ -1096,7 +2960,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tính chân thực",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tính chân thực"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-18",
@@ -1104,15 +2982,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "thử thách",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thử thách"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-3B-19",
             "word": "reverence",
             "pos": "n",
-            "meaning": "sự tôn kính",
+            "meaning": "sự tôn kính, kính trọng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự tôn kính, kính trọng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-3B-20",
@@ -1120,7 +3026,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "vô đạo đức",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "vô đạo đức"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-3B-21",
@@ -1128,7 +3048,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự trùng hợp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự trùng hợp"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           }
         ]
       }
@@ -1153,7 +3087,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "khí quyển",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "khí quyển"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-2",
@@ -1161,7 +3109,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "đường xích đạo",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "đường xích đạo"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-3",
@@ -1169,15 +3131,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "ẩm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "ẩm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-4",
             "word": "cycle",
             "pos": "n",
-            "meaning": "chu kỳ",
+            "meaning": "chu kỳ, vòng đời",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "chu kỳ, vòng đời"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-5",
@@ -1185,15 +3175,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự bay hơi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự bay hơi"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-6",
             "word": "saturate",
             "pos": "v",
-            "meaning": "bão hòa",
+            "meaning": "bão hòa, làm cho bão hòa",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "bão hòa, làm cho bão hòa"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-7",
@@ -1201,15 +3219,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "thuộc về nhiệt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thuộc về nhiệt"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-8",
             "word": "volume",
             "pos": "n",
-            "meaning": "thể tích, khối lượng",
+            "meaning": "thể tích, âm lượng, khối lượng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thể tích, âm lượng, khối lượng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-9",
@@ -1217,7 +3263,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "to lớn, đồ sộ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "to lớn, đồ sộ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-10",
@@ -1225,31 +3285,87 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "mở rộng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "mở rộng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-11",
             "word": "thaw",
             "pos": "v",
-            "meaning": "tan chảy",
+            "meaning": "tan chảy ra",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "tan chảy ra"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-12",
             "word": "trap",
             "pos": "v",
-            "meaning": "giữ lại",
+            "meaning": "giữ, chặn lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "giữ, chặn lại"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-13",
             "word": "absorb",
             "pos": "v",
-            "meaning": "hấp thụ",
+            "meaning": "hấp thụ, hấp thu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "hấp thụ, hấp thu"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-14",
@@ -1257,7 +3373,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "thải ra",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "thải ra"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-15",
@@ -1265,7 +3395,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "khí thải",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "khí thải"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-16",
@@ -1273,23 +3417,65 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "giữ lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "giữ lại"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-17",
             "word": "vary",
             "pos": "v",
-            "meaning": "biến đổi",
+            "meaning": "thay đổi, biến đổi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "thay đổi, biến đổi"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-18",
             "word": "variability",
             "pos": "n",
-            "meaning": "tính biến động",
+            "meaning": "tính biến động, biến thiên",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tính biến động, biến thiên"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-19",
@@ -1297,15 +3483,43 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "biến động",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "biến động"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4A-20",
             "word": "fluctuations",
             "pos": "n",
-            "meaning": "sự dao động",
+            "meaning": "sự dao động, sự biến động",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự dao động, sự biến động"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-21",
@@ -1313,7 +3527,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự thay đổi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự thay đổi"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-22",
@@ -1321,15 +3549,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự bất thường",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự bất thường"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-23",
             "word": "predictable",
             "pos": "adj",
-            "meaning": "có thể dự đoán",
+            "meaning": "có thể dự đoán được",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "có thể dự đoán được"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-24",
@@ -1337,7 +3593,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "được đặc trưng bởi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "được đặc trưng bởi"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4A-25",
@@ -1345,7 +3615,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "yếu tố",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "yếu tố"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       },
@@ -1353,16 +3637,30 @@ const VOCAB_DATA = [
         "id": "cluster-4B",
         "code": "4B",
         "title": "Tác động môi trường & Ô nhiễm",
-        "expectedCount": 17,
+        "expectedCount": 18,
         "writingPrompt": "Viết đoạn văn về hậu quả của ô nhiễm (*contamination*) và biến đổi khí hậu đối với đa dạng sinh học (*biodiversity, vulnerable, relocate*)",
         "words": [
           {
             "id": "cluster-4B-1",
             "word": "nonrenewable",
             "pos": "adj",
-            "meaning": "không thể tái tạo",
+            "meaning": "không thể tái tạo được",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "không thể tái tạo được"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4B-2",
@@ -1370,7 +3668,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự ô nhiễm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự ô nhiễm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4B-3",
@@ -1378,7 +3690,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "nơi xả ra",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "nơi xả ra"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4B-4",
@@ -1386,15 +3712,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "bộ lọc",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "bộ lọc"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4B-5",
             "word": "excess",
             "pos": "n",
-            "meaning": "sự dư thừa",
+            "meaning": "sự quá mức, dư thừa",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự quá mức, dư thừa"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4B-6",
@@ -1402,7 +3756,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "giảm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "giảm"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-7",
@@ -1410,7 +3778,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "bất lợi, tiêu cực",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "bất lợi, tiêu cực"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-8",
@@ -1418,7 +3800,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "làm trầm trọng hơn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "làm trầm trọng hơn"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-9",
@@ -1426,15 +3822,43 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "kích hoạt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "kích hoạt"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-10",
             "word": "vulnerable",
             "pos": "adj",
-            "meaning": "dễ bị tổn thương",
+            "meaning": "dễ bị tổn thương, dễ bị ảnh hưởng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "dễ bị tổn thương, dễ bị ảnh hưởng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-11",
@@ -1442,7 +3866,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự dịch chuyển",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự dịch chuyển"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-12",
@@ -1450,7 +3888,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "di dời",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "di dời"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-13",
@@ -1460,23 +3912,65 @@ const VOCAB_DATA = [
             "note": "Nguồn ghi: extiction",
             "altForms": [
               "extiction"
+            ],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự tuyệt chủng"
+              }
+            ],
+            "parts": [
+              "Part 2"
             ]
           },
           {
             "id": "cluster-4B-14",
             "word": "biodiversity",
             "pos": "n",
-            "meaning": "đa dạng sinh học",
+            "meaning": "sự đa dạng sinh học",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự đa dạng sinh học"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-15",
             "word": "uninhabitable",
             "pos": "adj",
-            "meaning": "không thể cư trú",
+            "meaning": "không thể cư trú được",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "không thể cư trú được"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-16",
@@ -1484,14 +3978,64 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "động vật có vú",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "động vật có vú"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4B-17",
             "word": "consequential",
             "pos": "adj",
-            "meaning": "mang tính hệ quả",
+            "meaning": "hệ quả",
             "note": "",
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "hệ quả"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
+          },
+          {
+            "id": "cluster-4B-18",
+            "word": "severely",
+            "pos": "adv",
+            "posList": [
+              "adv"
+            ],
+            "meaning": "một cách trầm trọng",
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "một cách trầm trọng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ],
+            "note": "Bổ sung từ file Excel TRS501",
             "altForms": []
           }
         ]
@@ -1507,9 +4051,23 @@ const VOCAB_DATA = [
             "id": "cluster-4C-1",
             "word": "intense",
             "pos": "adj",
-            "meaning": "dữ dội",
+            "meaning": "mãnh liệt, dữ dội",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mãnh liệt, dữ dội"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4C-2",
@@ -1517,7 +4075,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "tăng tốc, thúc đẩy",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "tăng tốc, thúc đẩy"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-4C-3",
@@ -1525,15 +4097,43 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "đảo ngược",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "đảo ngược"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-4",
             "word": "dramatically",
             "pos": "adv",
-            "meaning": "đáng kể, đột ngột",
+            "meaning": "một cách đột ngột, đáng kể",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "một cách đột ngột, đáng kể"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-5",
@@ -1541,7 +4141,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "đẩy mạnh",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "đẩy mạnh"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-6",
@@ -1549,7 +4163,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tiềm năng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tiềm năng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-7",
@@ -1557,7 +4185,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự giảm bớt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự giảm bớt"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-8",
@@ -1565,39 +4207,109 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "lập pháp, làm thành luật",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "lập pháp, làm thành luật"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-9",
             "word": "viable",
             "pos": "adj",
-            "meaning": "khả thi",
+            "meaning": "khả thi, có thể làm được",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "khả thi, có thể làm được"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-10",
             "word": "carry a risk",
             "pos": "v",
-            "meaning": "mang nguy cơ",
+            "meaning": "mang theo một nguy cơ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "mang theo một nguy cơ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-11",
             "word": "advantageous",
             "pos": "adj",
-            "meaning": "có lợi",
+            "meaning": "có lợi, thuận lợi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "có lợi, thuận lợi"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-12",
             "word": "comprehensive",
             "pos": "adj",
-            "meaning": "toàn diện",
+            "meaning": "toàn diện, đầy đủ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "toàn diện, đầy đủ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-13",
@@ -1605,7 +4317,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "đáng lưu ý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "đáng lưu ý"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-4C-14",
@@ -1613,7 +4339,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "đầy hứa hẹn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "đầy hứa hẹn"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       }
@@ -1636,17 +4376,47 @@ const VOCAB_DATA = [
             "id": "cluster-5A-1",
             "word": "hierarchical",
             "pos": "adj",
-            "meaning": "có thứ bậc",
+            "meaning": "có thứ bậc, có tôn ti",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "có thứ bậc, có tôn ti"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-2",
             "word": "noble",
-            "pos": "adj/n",
-            "meaning": "quý tộc",
+            "pos": "adj / n",
+            "meaning": "quý tộc, quý phái",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj",
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj",
+                  "n"
+                ],
+                "meaning": "quý tộc, quý phái"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-3",
@@ -1654,7 +4424,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "thường dân",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thường dân"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-4",
@@ -1662,7 +4446,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tu sĩ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tu sĩ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-5",
@@ -1670,15 +4468,45 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tu viện",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tu viện"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-6",
             "word": "conquest",
-            "pos": "v/n",
+            "pos": "v / n",
             "meaning": "chinh phục",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v",
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v",
+                  "n"
+                ],
+                "meaning": "chinh phục"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-7",
@@ -1686,15 +4514,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "kẻ xâm lược",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "kẻ xâm lược"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5A-8",
             "word": "fortified",
             "pos": "adj",
-            "meaning": "kiên cố",
+            "meaning": "kiên cố, củng cố",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "kiên cố, củng cố"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5A-9",
@@ -1702,23 +4558,65 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "chịu đựng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "chịu đựng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5A-10",
             "word": "flourish",
             "pos": "v",
-            "meaning": "hưng thịnh",
+            "meaning": "hưng thịnh, phát triển mạnh",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "hưng thịnh, phát triển mạnh"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-11",
             "word": "decay",
             "pos": "n",
-            "meaning": "sự suy tàn",
+            "meaning": "tình trạng đổ nát, suy tàn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tình trạng đổ nát, suy tàn"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-12",
@@ -1726,7 +4624,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "thế hệ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thế hệ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5A-13",
@@ -1734,23 +4646,65 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "đang tranh chấp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "đang tranh chấp"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5A-14",
             "word": "virtually",
             "pos": "adv",
-            "meaning": "hầu như",
+            "meaning": "hầu như, gần như",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "hầu như, gần như"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5A-15",
             "word": "go to great lengths",
             "pos": "v",
-            "meaning": "cố gắng hết sức",
+            "meaning": "làm mọi thứ để đạt được, cố gắng hết sức",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "làm mọi thứ để đạt được, cố gắng hết sức"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       },
@@ -1767,15 +4721,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "thẩm mỹ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thẩm mỹ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-2",
             "word": "ornate",
             "pos": "adj",
-            "meaning": "lộng lẫy, công phu",
+            "meaning": "văn hoa, trang trí công phụ, lộng lẫy",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "văn hoa, trang trí công phụ, lộng lẫy"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-3",
@@ -1783,7 +4765,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "tuyệt đẹp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "tuyệt đẹp"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-4",
@@ -1791,7 +4787,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "kỳ quan",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "kỳ quan"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-5",
@@ -1799,15 +4809,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "mang tính biểu tượng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mang tính biểu tượng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-6",
             "word": "phenomenal",
             "pos": "adj",
-            "meaning": "phi thường",
+            "meaning": "phi thường, ấn tượng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "phi thường, ấn tượng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-7",
@@ -1815,15 +4853,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự thành thạo",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự thành thạo"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-8",
             "word": "prominent",
             "pos": "adj",
-            "meaning": "nổi bật",
+            "meaning": "nổi bật, đáng chú ý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "nổi bật, đáng chú ý"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-9",
@@ -1831,7 +4897,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "viết, sáng tác",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "viết, sáng tác"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-10",
@@ -1839,7 +4919,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "thể loại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thể loại"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-11",
@@ -1847,15 +4941,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "thể trữ tình",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thể trữ tình"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-12",
             "word": "mystical",
             "pos": "adj",
-            "meaning": "huyền bí",
+            "meaning": "huyền bí, thần bí",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "huyền bí, thần bí"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-13",
@@ -1863,15 +4985,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "bài phê bình",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "bài phê bình"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-14",
             "word": "portray",
             "pos": "v",
-            "meaning": "phác họa",
+            "meaning": "vẽ chân dung, phác họa",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "vẽ chân dung, phác họa"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-15",
@@ -1879,7 +5029,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "cận cảnh",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "cận cảnh"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-16",
@@ -1887,23 +5051,72 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "ngành may mặc",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "ngành may mặc"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-17",
             "word": "woven",
             "pos": "v",
-            "meaning": "dệt, đan",
+            "meaning": "dệt, đan, kết lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "dệt, đan, kết lại"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-18",
             "word": "fleece",
-            "pos": "v/n",
-            "meaning": "dựng / lông cừu",
+            "pos": "v / n",
+            "meaning": "(v) dựng; (n) lông cừu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v",
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "dựng"
+              },
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "lông cừu"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-19",
@@ -1911,7 +5124,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sơ đồ mặt bằng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sơ đồ mặt bằng"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-20",
@@ -1919,7 +5146,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "tham gia vào",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "tham gia vào"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-5B-21",
@@ -1927,7 +5168,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự hấp dẫn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự hấp dẫn"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5B-22",
@@ -1935,7 +5190,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "kính đeo mắt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "kính đeo mắt"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       },
@@ -1952,23 +5221,65 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "ẩm thực",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "ẩm thực"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-2",
             "word": "sustenance",
             "pos": "n",
-            "meaning": "thức ăn, chất bổ",
+            "meaning": "chất bổ, thức ăn, phương tiện sinh sống",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "chất bổ, thức ăn, phương tiện sinh sống"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-3",
             "word": "staple",
             "pos": "n",
-            "meaning": "lương thực/cái chủ yếu",
+            "meaning": "cái chính, chủ yếu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "cái chính, chủ yếu"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-4",
@@ -1976,63 +5287,177 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "bổ dưỡng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "bổ dưỡng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-5",
             "word": "roasted",
             "pos": "adj",
-            "meaning": "được quay/nướng",
+            "meaning": "được quay, nướng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "được quay, nướng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-6",
             "word": "nourish",
             "pos": "v",
-            "meaning": "nuôi dưỡng",
+            "meaning": "nuôi dưỡng, ấp ủ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "nuôi dưỡng, ấp ủ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-7",
             "word": "lavish",
             "pos": "adj",
-            "meaning": "xa hoa",
+            "meaning": "xa hoa, phóng túng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "xa hoa, phóng túng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-8",
             "word": "extravagant",
-            "pos": "n/adj",
-            "meaning": "phung phí",
+            "pos": "n / adj",
+            "meaning": "phung phí, hoang phí",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n",
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n",
+                  "adj"
+                ],
+                "meaning": "phung phí, hoang phí"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-9",
             "word": "abundant",
             "pos": "adj",
-            "meaning": "phong phú, thừa thãi",
+            "meaning": "nhiều, phong phú, thừa thãi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "nhiều, phong phú, thừa thãi"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-10",
             "word": "mobility",
             "pos": "n",
-            "meaning": "sự di động",
+            "meaning": "sự di động, lưu động",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự di động, lưu động"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-5C-11",
             "word": "on a regular basis",
             "pos": "adv",
-            "meaning": "thường xuyên",
+            "meaning": "một cách đều đặn, thường xuyên",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "một cách đều đặn, thường xuyên"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           }
         ]
       }
@@ -2057,7 +5482,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tuổi thọ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tuổi thọ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6A-2",
@@ -2065,15 +5504,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "mãn tính",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mãn tính"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-3",
             "word": "heal",
             "pos": "v",
-            "meaning": "chữa lành",
+            "meaning": "làm lành, chữa lành",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "làm lành, chữa lành"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-4",
@@ -2081,23 +5548,65 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "làm trẻ lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "làm trẻ lại"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-5",
             "word": "transplant",
             "pos": "v",
-            "meaning": "cấy ghép",
+            "meaning": "cấy ghép (nội tạng)",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "cấy ghép (nội tạng)"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-6",
             "word": "scab",
             "pos": "n",
-            "meaning": "vết vảy",
+            "meaning": "vết vảy sau khi máu đông lại",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "vết vảy sau khi máu đông lại"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-7",
@@ -2105,7 +5614,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "mạch máu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "mạch máu"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-8",
@@ -2113,15 +5636,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "động mạch",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "động mạch"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-9",
             "word": "tissues",
             "pos": "n",
-            "meaning": "mô tế bào / giấy ăn",
+            "meaning": "giấy ăn, mô tế bào",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "giấy ăn, mô tế bào"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-10",
@@ -2129,31 +5680,87 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "bộ răng giả",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "bộ răng giả"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6A-11",
             "word": "orthopedic",
             "pos": "adj",
-            "meaning": "thuộc khoa chỉnh hình",
+            "meaning": "thuộc về khoa chỉnh hình",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "thuộc về khoa chỉnh hình"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6A-12",
             "word": "filling",
             "pos": "n",
-            "meaning": "trám răng",
+            "meaning": "trám răng, hàn răng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "trám răng, hàn răng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6A-13",
             "word": "cavity",
             "pos": "n",
-            "meaning": "lỗ răng sâu, lỗ hổng",
+            "meaning": "lỗ hổng, lỗ răng sâu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "lỗ hổng, lỗ răng sâu"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-14",
@@ -2163,15 +5770,51 @@ const VOCAB_DATA = [
             "note": "Nguồn ghi: malfuntioning",
             "altForms": [
               "malfuntioning"
+            ],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "trục trặc, lỗi"
+              }
+            ],
+            "parts": [
+              "Part 2"
             ]
           },
           {
             "id": "cluster-6A-15",
             "word": "fracture",
-            "pos": "v/n",
-            "meaning": "nứt / vết nứt",
+            "pos": "v / n",
+            "meaning": "(v) nứt; (n) khe nứt, vết nứt",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v",
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "nứt"
+              },
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "khe nứt, vết nứt"
+              }
+            ],
+            "parts": [
+              "Part 1",
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-16",
@@ -2179,7 +5822,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "sự suy thoái, xuống cấp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự suy thoái, xuống cấp"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6A-17",
@@ -2187,7 +5844,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "chiến đấu với",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "chiến đấu với"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-18",
@@ -2195,23 +5866,65 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "tác nhân kích thích",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "tác nhân kích thích"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-19",
             "word": "concentration",
             "pos": "n",
-            "meaning": "nồng độ, sự tập trung",
+            "meaning": "sự tập trung, nồng độ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự tập trung, nồng độ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-20",
             "word": "block",
             "pos": "v",
-            "meaning": "ngăn chặn",
+            "meaning": "ngăn cản, ngăn chặn",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "ngăn cản, ngăn chặn"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6A-21",
@@ -2219,15 +5932,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "hiệu lực",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "hiệu lực"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6A-22",
             "word": "spontaneously",
             "pos": "adv",
-            "meaning": "tự phát",
+            "meaning": "một cách tự phát, tự ý",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "một cách tự phát, tự ý"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           }
         ]
       },
@@ -2242,9 +5983,23 @@ const VOCAB_DATA = [
             "id": "cluster-6B-1",
             "word": "simulate",
             "pos": "v",
-            "meaning": "mô phỏng",
+            "meaning": "mô phỏng, giả lập",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "mô phỏng, giả lập"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-2",
@@ -2252,23 +6007,65 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "độ bền",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "độ bền"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-3",
             "word": "versatility",
             "pos": "n",
-            "meaning": "sự đa năng",
+            "meaning": "sự linh hoạt, đa năng",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "sự linh hoạt, đa năng"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-4",
             "word": "composite",
             "pos": "n",
-            "meaning": "vật liệu tổng hợp/hỗn hợp",
+            "meaning": "hỗn hợp, kết hợp, tổng hợp",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "hỗn hợp, kết hợp, tổng hợp"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-5",
@@ -2276,7 +6073,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "được tùy chỉnh",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "được tùy chỉnh"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-6",
@@ -2284,15 +6095,43 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "mạnh mẽ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mạnh mẽ"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-7",
             "word": "innovative",
             "pos": "adj",
-            "meaning": "sáng tạo, đổi mới",
+            "meaning": "mang tính sáng tạo, đổi mới",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mang tính sáng tạo, đổi mới"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-8",
@@ -2300,7 +6139,21 @@ const VOCAB_DATA = [
             "pos": "adj",
             "meaning": "mới lạ",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adj"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adj"
+                ],
+                "meaning": "mới lạ"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-9",
@@ -2308,15 +6161,43 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "thành phần",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "thành phần"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-10",
             "word": "refine",
             "pos": "v",
-            "meaning": "tinh chế, lọc",
+            "meaning": "lọc, tinh chế",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "lọc, tinh chế"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-11",
@@ -2324,7 +6205,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "mẫu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "mẫu"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-12",
@@ -2332,7 +6227,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "bao gồm",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "bao gồm"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-13",
@@ -2340,7 +6249,21 @@ const VOCAB_DATA = [
             "pos": "n",
             "meaning": "vị trí, tư thế",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "n"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "n"
+                ],
+                "meaning": "vị trí, tư thế"
+              }
+            ],
+            "parts": [
+              "Part 1"
+            ]
           },
           {
             "id": "cluster-6B-14",
@@ -2348,7 +6271,21 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "thay đổi",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "thay đổi"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-15",
@@ -2356,31 +6293,87 @@ const VOCAB_DATA = [
             "pos": "phrase",
             "meaning": "cho đến nay",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "phrase"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "phrase"
+                ],
+                "meaning": "cho đến nay"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-16",
             "word": "extensively",
             "pos": "adv",
-            "meaning": "chuyên sâu, rộng rãi",
+            "meaning": "bao quát, chuyên sâu",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "bao quát, chuyên sâu"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-17",
             "word": "exclusively",
             "pos": "adv",
-            "meaning": "độc quyền, duy nhất",
+            "meaning": "duy nhất, độc quyền",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "duy nhất, độc quyền"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-18",
             "word": "undoubtedly",
             "pos": "adv",
-            "meaning": "không còn nghi ngờ gì",
+            "meaning": "không còn nghi ngờ gì nữa",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "adv"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "adv"
+                ],
+                "meaning": "không còn nghi ngờ gì nữa"
+              }
+            ],
+            "parts": [
+              "Part 2"
+            ]
           },
           {
             "id": "cluster-6B-19",
@@ -2388,7 +6381,22 @@ const VOCAB_DATA = [
             "pos": "v",
             "meaning": "tiến hóa, phát triển",
             "note": "",
-            "altForms": []
+            "altForms": [],
+            "posList": [
+              "v"
+            ],
+            "senses": [
+              {
+                "posList": [
+                  "v"
+                ],
+                "meaning": "tiến hóa, phát triển"
+              }
+            ],
+            "parts": [
+              "Part 1",
+              "Part 2"
+            ]
           }
         ]
       }

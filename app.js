@@ -88,6 +88,7 @@
 
     // List mode options
     listFilter: 'all', // 'all' | 'unmastered' | 'mastered' | 'starred'
+    listPosFilter: 'all', // 'all' | 'n' | 'v' | 'adj' | 'adv' | 'phrase'
     listSort: 'default', // 'default' | 'az' | 'unmastered'
     hideMeaning: false,
     hideWord: false,
@@ -137,11 +138,14 @@
     openSidebarBtn: document.getElementById('openSidebarBtn'),
     closeSidebarBtn: document.getElementById('closeSidebarBtn'),
     groupNavList: document.getElementById('groupNavList'),
+    brandSubtitle: document.getElementById('brandSubtitle'),
     overallProgressText: document.getElementById('overallProgressText'),
     overallProgressBar: document.getElementById('overallProgressBar'),
     countAll: document.getElementById('countAll'),
     countUnmastered: document.getElementById('countUnmastered'),
     countStarred: document.getElementById('countStarred'),
+    countPart1: document.getElementById('countPart1'),
+    countPart2: document.getElementById('countPart2'),
     scopeBreadcrumb: document.getElementById('scopeBreadcrumb'),
     scopeTitle: document.getElementById('scopeTitle'),
     scopeProgressChip: document.getElementById('scopeProgressChip'),
@@ -180,13 +184,48 @@
   }
 
   function getPosClass(pos) {
-    const p = (pos || '').toLowerCase();
+    const p = (pos || '').toLowerCase().trim();
     if (p.includes('phrase')) return 'pos-phrase';
-    if (p.startsWith('n')) return 'pos-n';
-    if (p.startsWith('v')) return 'pos-v';
+    if (p === 'n' || p.startsWith('n')) return 'pos-n';
+    if (p === 'v' || p.startsWith('v')) return 'pos-v';
     if (p.startsWith('adj')) return 'pos-adj';
     if (p.startsWith('adv')) return 'pos-adv';
     return 'pos-phrase';
+  }
+
+  function renderPosBadges(posListOrWord) {
+    const list = Array.isArray(posListOrWord)
+      ? posListOrWord
+      : posListOrWord.posList && posListOrWord.posList.length
+        ? posListOrWord.posList
+        : String(posListOrWord.pos || 'phrase')
+            .split('/')
+            .map((x) => x.trim())
+            .filter(Boolean);
+    return `<span class="pos-badges">${list
+      .map((p) => `<span class="pos-badge ${getPosClass(p)}">${escapeHtml(p)}</span>`)
+      .join('')}</span>`;
+  }
+
+  function renderMeaningHtml(wordObj, inline = false) {
+    const senses = wordObj.senses || [];
+    if (senses.length > 1) {
+      if (inline) {
+        return senses
+          .map(
+            (s) =>
+              `${renderPosBadges(s.posList)} <span>${escapeHtml(s.meaning)}</span>`
+          )
+          .join(' &nbsp;·&nbsp; ');
+      }
+      return `<div class="sense-list">${senses
+        .map(
+          (s) =>
+            `<div class="sense-row">${renderPosBadges(s.posList)}<span>${escapeHtml(s.meaning)}</span></div>`
+        )
+        .join('')}</div>`;
+    }
+    return escapeHtml(wordObj.meaning);
   }
 
   let toastTimer = null;
@@ -233,6 +272,8 @@
       words = ALL_WORDS.filter((w) => !progress.mastered.has(w.id));
     } else if (state.scopeType === 'starred') {
       words = ALL_WORDS.filter((w) => progress.starred.has(w.id));
+    } else if (state.scopeType === 'part') {
+      words = ALL_WORDS.filter((w) => (w.parts || []).includes(state.scopeId));
     } else if (state.scopeType === 'group') {
       words = ALL_WORDS.filter((w) => w.groupId === state.scopeId);
     } else if (state.scopeType === 'cluster') {
@@ -323,8 +364,9 @@
 
     els.groupNavList.innerHTML = html;
 
-    // Highlight top quick nav items
-    document.querySelectorAll('.nav-section > .nav-item').forEach((btn) => {
+    // Highlight top quick nav items (including Part 1 / Part 2)
+    document.querySelectorAll('.nav-section .nav-item[data-scope-type]').forEach((btn) => {
+      if (btn.closest('#groupNavList')) return;
       const match =
         btn.dataset.scopeType === state.scopeType && btn.dataset.scopeId === state.scopeId;
       btn.classList.toggle('active', match);
@@ -336,12 +378,21 @@
     const masteredCount = progress.mastered.size;
     const pct = total ? Math.round((masteredCount / total) * 100) : 0;
 
+    if (els.brandSubtitle) {
+      els.brandSubtitle.textContent = `${total} từ · ${VOCAB_DATA.length} nhóm · ${CLUSTER_MAP.size} cụm`;
+    }
     els.overallProgressText.textContent = `${masteredCount} / ${total} (${pct}%)`;
     els.overallProgressBar.style.width = `${pct}%`;
 
     els.countAll.textContent = total;
     els.countUnmastered.textContent = total - masteredCount;
     els.countStarred.textContent = progress.starred.size;
+    if (els.countPart1) {
+      els.countPart1.textContent = ALL_WORDS.filter((w) => (w.parts || []).includes('Part 1')).length;
+    }
+    if (els.countPart2) {
+      els.countPart2.textContent = ALL_WORDS.filter((w) => (w.parts || []).includes('Part 2')).length;
+    }
 
     const scopeWords = getScopeWords();
     const scopeMastered = scopeWords.filter((w) => progress.mastered.has(w.id)).length;
@@ -352,14 +403,17 @@
 
   function updateHeader() {
     if (state.scopeType === 'all') {
-      els.scopeBreadcrumb.textContent = 'Toàn bộ kho từ vựng';
-      els.scopeTitle.textContent = 'Tất cả từ vựng (276 từ)';
+      els.scopeBreadcrumb.textContent = 'Toàn bộ kho từ vựng · TRS501';
+      els.scopeTitle.textContent = `Tất cả từ vựng (${ALL_WORDS.length} từ)`;
     } else if (state.scopeType === 'unmastered') {
       els.scopeBreadcrumb.textContent = 'Bộ lọc nhanh';
       els.scopeTitle.textContent = 'Từ chưa thuộc';
     } else if (state.scopeType === 'starred') {
       els.scopeBreadcrumb.textContent = 'Bộ lọc nhanh';
       els.scopeTitle.textContent = 'Từ đánh dấu sao';
+    } else if (state.scopeType === 'part') {
+      els.scopeBreadcrumb.textContent = 'Theo phân phần TRS501 Wordlist';
+      els.scopeTitle.textContent = `TRS5 - ${state.scopeId}`;
     } else if (state.scopeType === 'group') {
       const g = GROUP_MAP.get(state.scopeId);
       els.scopeBreadcrumb.textContent = `Nhóm ${g.number} · ${g.titleEn}`;
@@ -418,6 +472,10 @@
     const scopeWords = getScopeWords();
     let words = applyFilter(scopeWords, state.listFilter);
 
+    if (state.listPosFilter !== 'all') {
+      words = words.filter((w) => (w.posList || [w.pos]).includes(state.listPosFilter));
+    }
+
     if (state.listSort === 'az') {
       words = words.slice().sort((a, b) => a.word.localeCompare(b.word));
     } else if (state.listSort === 'unmastered') {
@@ -456,6 +514,14 @@
         <div class="control-actions">
           <button class="chip-btn ${state.hideMeaning ? 'active' : ''}" id="toggleHideMeaningBtn">🙈 Ẩn nghĩa Việt</button>
           <button class="chip-btn ${state.hideWord ? 'active' : ''}" id="toggleHideWordBtn">🙈 Ẩn từ Anh</button>
+          <select id="listPosFilterSelect" class="select-input" aria-label="Lọc theo từ loại">
+            <option value="all" ${state.listPosFilter === 'all' ? 'selected' : ''}>Tất cả từ loại</option>
+            <option value="n" ${state.listPosFilter === 'n' ? 'selected' : ''}>Danh từ (n)</option>
+            <option value="v" ${state.listPosFilter === 'v' ? 'selected' : ''}>Động từ (v)</option>
+            <option value="adj" ${state.listPosFilter === 'adj' ? 'selected' : ''}>Tính từ (adj)</option>
+            <option value="adv" ${state.listPosFilter === 'adv' ? 'selected' : ''}>Trạng từ (adv)</option>
+            <option value="phrase" ${state.listPosFilter === 'phrase' ? 'selected' : ''}>Cụm từ (phrase)</option>
+          </select>
           <select id="listSortSelect" class="select-input" aria-label="Sắp xếp từ vựng">
             <option value="default" ${state.listSort === 'default' ? 'selected' : ''}>Thứ tự gốc</option>
             <option value="az" ${state.listSort === 'az' ? 'selected' : ''}>A → Z</option>
@@ -488,7 +554,7 @@
               <div class="word-main">
                 <div class="word-english-row">
                   <span class="word-english ${state.hideWord ? 'blurred-text' : ''}" data-reveal>${escapeHtml(w.word)}</span>
-                  <span class="pos-badge ${getPosClass(w.pos)}">${escapeHtml(w.pos)}</span>
+                  ${renderPosBadges(w)}
                 </div>
               </div>
               <div class="word-card-actions">
@@ -497,11 +563,13 @@
                 <button class="mini-icon-btn ${isMastered ? 'mastered' : ''}" data-master="${w.id}" title="${isMastered ? 'Bỏ đánh dấu đã thuộc' : 'Đánh dấu đã thuộc'}" aria-label="Đánh dấu đã thuộc">${isMastered ? '✓' : '○'}</button>
               </div>
             </div>
-            <div class="word-meaning ${state.hideMeaning ? 'blurred-text' : ''}" data-reveal>${escapeHtml(w.meaning)}</div>
+            <div class="word-meaning ${state.hideMeaning ? 'blurred-text' : ''}" data-reveal>${renderMeaningHtml(w)}</div>
             ${w.note ? `<div class="word-note">ⓘ ${escapeHtml(w.note)}</div>` : ''}
             <div class="word-meta">
               <span>Cụm ${w.clusterCode} · ${escapeHtml(w.clusterTitle)}</span>
-              <span>${isMastered ? 'Đã thuộc' : 'Chưa thuộc'}</span>
+              <span style="display:inline-flex;align-items:center;gap:6px;">
+                ${(w.parts || []).map((p) => `<span class="part-tag">${escapeHtml(p)}</span>`).join('')}
+              </span>
             </div>
           </article>
         `;
@@ -542,6 +610,14 @@
     if (hideWordBtn) {
       hideWordBtn.addEventListener('click', () => {
         state.hideWord = !state.hideWord;
+        renderListMode();
+      });
+    }
+
+    const posSel = document.getElementById('listPosFilterSelect');
+    if (posSel) {
+      posSel.addEventListener('change', (e) => {
+        state.listPosFilter = e.target.value;
         renderListMode();
       });
     }
@@ -645,7 +721,7 @@
             <!-- Front -->
             <div class="flashcard-face flashcard-front">
               <div class="fc-top">
-                <span class="pos-badge ${getPosClass(card.pos)}">${escapeHtml(card.pos)}</span>
+                ${renderPosBadges(card)}
                 <div style="display:flex;gap:6px;">
                   <button class="mini-icon-btn" id="fcSpeakFrontBtn" title="Nghe phát âm (A)">🔊</button>
                   <button class="mini-icon-btn ${isStarred ? 'starred' : ''}" id="fcStarFrontBtn" title="Đánh dấu sao (S)">${isStarred ? '★' : '☆'}</button>
@@ -655,7 +731,7 @@
                 ${
                   frontIsEn
                     ? `<div class="fc-word">${escapeHtml(card.word)}</div>`
-                    : `<div class="fc-meaning">${escapeHtml(card.meaning)}</div>`
+                    : `<div class="fc-meaning">${renderMeaningHtml(card, true)}</div>`
                 }
                 <div class="fc-sub">${isMastered ? '✅ Đã thuộc' : 'Chưa thuộc'}</div>
               </div>
@@ -665,7 +741,7 @@
             <!-- Back -->
             <div class="flashcard-face flashcard-back">
               <div class="fc-top">
-                <span class="pos-badge ${getPosClass(card.pos)}">${escapeHtml(card.pos)}</span>
+                ${renderPosBadges(card)}
                 <div style="display:flex;gap:6px;">
                   <button class="mini-icon-btn" id="fcSpeakBackBtn" title="Nghe phát âm (A)">🔊</button>
                   <button class="mini-icon-btn ${isStarred ? 'starred' : ''}" id="fcStarBackBtn" title="Đánh dấu sao (S)">${isStarred ? '★' : '☆'}</button>
@@ -674,14 +750,14 @@
               <div class="fc-center">
                 ${
                   frontIsEn
-                    ? `<div class="fc-meaning">${escapeHtml(card.meaning)}</div>
+                    ? `<div class="fc-meaning">${renderMeaningHtml(card, true)}</div>
                        <div class="fc-sub">${escapeHtml(card.word)}</div>`
                     : `<div class="fc-word">${escapeHtml(card.word)}</div>
-                       <div class="fc-sub">${escapeHtml(card.meaning)}</div>`
+                       <div class="fc-sub">${renderMeaningHtml(card, true)}</div>`
                 }
                 ${card.note ? `<div class="word-note" style="margin-top:10px;">ⓘ ${escapeHtml(card.note)}</div>` : ''}
               </div>
-              <div class="fc-hint">Cụm ${card.clusterCode} · Nhóm ${card.groupNumber}</div>
+              <div class="fc-hint">Cụm ${card.clusterCode} · Nhóm ${card.groupNumber}${(card.parts || []).length ? ` · ${(card.parts || []).join(' & ')}` : ''}</div>
             </div>
           </div>
         </div>
@@ -888,7 +964,7 @@
               .map(
                 (w) => `
               <div class="wrong-review-item">
-                <span><strong>${escapeHtml(w.word)}</strong> <span class="pos-badge ${getPosClass(w.pos)}">${escapeHtml(w.pos)}</span></span>
+                <span><strong>${escapeHtml(w.word)}</strong> ${renderPosBadges(w)}</span>
                 <span style="color:var(--text-secondary)">${escapeHtml(w.meaning)}</span>
               </div>
             `
@@ -927,18 +1003,18 @@
     if (state.quizDirection === 'en-vi') {
       promptHtml = `
         <span>${escapeHtml(q.target.word)}</span>
-        <span class="pos-badge ${getPosClass(q.target.pos)}">${escapeHtml(q.target.pos)}</span>
+        ${renderPosBadges(q.target)}
         <button class="icon-btn" id="quizSpeakBtn" title="Nghe phát âm">🔊</button>
       `;
     } else if (state.quizDirection === 'vi-en') {
       promptHtml = `
-        <span>${escapeHtml(q.target.meaning)}</span>
-        <span class="pos-badge ${getPosClass(q.target.pos)}">${escapeHtml(q.target.pos)}</span>
+        <span>${renderMeaningHtml(q.target, true)}</span>
+        ${(q.target.senses || []).length > 1 ? '' : renderPosBadges(q.target)}
       `;
     } else {
       promptHtml = `
         <button class="btn btn-primary" id="quizSpeakBtn">🔊 Nghe từ vựng</button>
-        <span class="pos-badge ${getPosClass(q.target.pos)}">${escapeHtml(q.target.pos)}</span>
+        ${renderPosBadges(q.target)}
       `;
     }
 
@@ -1201,11 +1277,11 @@
         <div class="quiz-card">
           <div class="quiz-question-label">
             <span>Gõ từ tiếng Anh tương ứng</span>
-            <span class="pos-badge ${getPosClass(item.pos)}">${escapeHtml(item.pos)}</span>
+            ${renderPosBadges(item)}
           </div>
 
           <div class="quiz-prompt" style="margin-bottom:10px;">
-            <span>${escapeHtml(item.meaning)}</span>
+            <span>${renderMeaningHtml(item, true)}</span>
           </div>
 
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
@@ -1445,7 +1521,7 @@
           <div class="chip-meaning-preview" id="chipMeaningPreview">
             ${
               selectedWord
-                ? `<strong>${escapeHtml(selectedWord.word)}</strong> <span class="pos-badge ${getPosClass(selectedWord.pos)}">${escapeHtml(selectedWord.pos)}</span><br/>${escapeHtml(selectedWord.meaning)}`
+                ? `<strong>${escapeHtml(selectedWord.word)}</strong> ${renderPosBadges(selectedWord)}<br/>${renderMeaningHtml(selectedWord)}`
                 : ''
             }
           </div>
@@ -1500,7 +1576,7 @@
         speakWord(w.word);
         const preview = document.getElementById('chipMeaningPreview');
         if (preview) {
-          preview.innerHTML = `<strong>${escapeHtml(w.word)}</strong> <span class="pos-badge ${getPosClass(w.pos)}">${escapeHtml(w.pos)}</span><br/>${escapeHtml(w.meaning)}`;
+          preview.innerHTML = `<strong>${escapeHtml(w.word)}</strong> ${renderPosBadges(w)}<br/>${renderMeaningHtml(w)}`;
         }
       });
     });
