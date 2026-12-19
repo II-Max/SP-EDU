@@ -844,6 +844,231 @@ button {
   border: 1px solid var(--border);
 }
 
+/* Example sentences on cards & quiz */
+.word-example {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  border-left: 3px solid var(--primary);
+  padding: 7px 10px;
+  border-radius: 0 8px 8px 0;
+}
+
+.word-example strong {
+  color: var(--primary);
+}
+
+.word-example-vi {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.quiz-sentence-box {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.65;
+  margin: 10px 0 14px;
+  color: var(--text);
+}
+
+.quiz-blank {
+  display: inline-block;
+  min-width: 96px;
+  padding: 1px 10px;
+  margin: 0 3px;
+  border-bottom: 2.5px dashed var(--primary);
+  color: var(--primary);
+  font-weight: 800;
+  text-align: center;
+  background: var(--primary-soft);
+  border-radius: 6px;
+}
+
+.quiz-blank.solved {
+  border-bottom-style: solid;
+  border-color: var(--success);
+  color: var(--success);
+  background: var(--success-soft);
+}
+
+.quiz-vi-hint {
+  font-size: 14px;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 18px;
+}
+
+/* Cloze Passage Mode */
+.cloze-layout {
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 20px;
+  align-items: start;
+}
+
+.cloze-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cloze-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.cloze-title {
+  margin: 4px 0 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.cloze-passage {
+  font-size: 16.5px;
+  line-height: 2.25;
+  color: var(--text);
+  margin: 16px 0 20px;
+}
+
+.cloze-slot {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 88px;
+  padding: 2px 10px;
+  margin: 0 3px;
+  border-radius: 8px;
+  border: 1.5px dashed var(--border-strong);
+  background: var(--surface-subtle);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-muted);
+  vertical-align: baseline;
+  transition: all 0.15s;
+}
+
+.cloze-slot:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.cloze-slot.active {
+  border-style: solid;
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+.cloze-slot.filled {
+  border-style: solid;
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.cloze-slot.correct {
+  border-style: solid;
+  border-color: var(--success);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.cloze-slot.wrong {
+  border-style: solid;
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
+  text-decoration: line-through;
+}
+
+.cloze-slot-num {
+  font-size: 11px;
+  font-weight: 800;
+  opacity: 0.7;
+}
+
+.cloze-correction {
+  display: inline-block;
+  margin-left: 4px;
+  margin-right: 4px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--success-soft);
+  color: var(--success);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.word-bank-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.word-bank-pill {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-subtle);
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  transition: all 0.15s;
+  text-align: left;
+}
+
+.word-bank-pill:hover:not(:disabled) {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.word-bank-pill.used {
+  opacity: 0.42;
+  text-decoration: line-through;
+}
+
+.word-bank-hint {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.cloze-translation {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border-left: 3px solid var(--success);
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 980px) {
+  .cloze-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
 .pos-n { background: var(--pos-n-bg); color: var(--pos-n-text); }
 .pos-v { background: var(--pos-v-bg); color: var(--pos-v-text); }
 .pos-adj { background: var(--pos-adj-bg); color: var(--pos-adj-text); }

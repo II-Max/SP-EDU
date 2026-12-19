@@ -92,6 +92,7 @@
     listSort: 'default', // 'default' | 'az' | 'unmastered'
     hideMeaning: false,
     hideWord: false,
+    showExamples: true,
 
     // Flashcard state
     fcDeck: [],
@@ -102,7 +103,8 @@
     fcAutoSpeak: false,
 
     // Quiz state
-    quizDirection: 'en-vi', // 'en-vi' | 'vi-en' | 'audio-vi'
+    quizDirection: 'context-cloze', // 'context-cloze' | 'en-vi' | 'vi-en' | 'audio-vi'
+    quizShowViHint: false,
     quizFilter: 'all',
     quizLimit: 20, // 10 | 20 | 0 (all)
     quizQuestions: [],
@@ -113,6 +115,15 @@
     quizSelectedIdx: -1,
     quizWrongWords: [],
     quizFinished: false,
+
+    // Cloze Passage state
+    clozePassageId: 'p-1A-1',
+    clozeSelections: [], // array of chosen word strings or null
+    clozeActiveSlot: 0,
+    clozeChecked: false,
+    clozeShowHints: false,
+    clozeAddDistractors: false,
+    clozeBankWords: [],
 
     // Typing state
     typingFilter: 'all',
@@ -438,9 +449,19 @@
 
     if (scopeType === 'cluster') {
       state.writingClusterId = scopeId;
+      const firstP = (typeof CLOZE_PASSAGES !== 'undefined' ? CLOZE_PASSAGES : []).find(
+        (p) => p.clusterId === scopeId
+      );
+      if (firstP) state.clozePassageId = firstP.id;
     } else if (scopeType === 'group') {
       const g = GROUP_MAP.get(scopeId);
-      if (g && g.clusters.length) state.writingClusterId = g.clusters[0].id;
+      if (g && g.clusters.length) {
+        state.writingClusterId = g.clusters[0].id;
+        const firstP = (typeof CLOZE_PASSAGES !== 'undefined' ? CLOZE_PASSAGES : []).find(
+          (p) => p.clusterId === g.clusters[0].id
+        );
+        if (firstP) state.clozePassageId = firstP.id;
+      }
     }
 
     // Close mobile sidebar
@@ -455,6 +476,7 @@
     state.mode = mode;
     if (mode === 'flashcards') initFlashcards();
     if (mode === 'quiz') initQuiz();
+    if (mode === 'cloze') initClozePassage(state.clozePassageId);
     if (mode === 'typing') initTyping();
     renderAll();
   }
@@ -462,6 +484,7 @@
   function resetActiveStudySession() {
     if (state.mode === 'flashcards') initFlashcards();
     if (state.mode === 'quiz') initQuiz();
+    if (state.mode === 'cloze') initClozePassage(state.clozePassageId);
     if (state.mode === 'typing') initTyping();
   }
 
@@ -512,6 +535,7 @@
         </div>
 
         <div class="control-actions">
+          <button class="chip-btn ${state.showExamples ? 'active' : ''}" id="toggleExamplesBtn">💬 Ví dụ</button>
           <button class="chip-btn ${state.hideMeaning ? 'active' : ''}" id="toggleHideMeaningBtn">🙈 Ẩn nghĩa Việt</button>
           <button class="chip-btn ${state.hideWord ? 'active' : ''}" id="toggleHideWordBtn">🙈 Ẩn từ Anh</button>
           <select id="listPosFilterSelect" class="select-input" aria-label="Lọc theo từ loại">
@@ -564,6 +588,14 @@
               </div>
             </div>
             <div class="word-meaning ${state.hideMeaning ? 'blurred-text' : ''}" data-reveal>${renderMeaningHtml(w)}</div>
+            ${
+              state.showExamples && typeof WORD_EXAMPLES !== 'undefined' && WORD_EXAMPLES[w.word]
+                ? `<div class="word-example">
+                    <div>${escapeHtml(WORD_EXAMPLES[w.word].en).replace('___', `<strong>${escapeHtml(w.word)}</strong>`)}</div>
+                    <div class="word-example-vi">${escapeHtml(WORD_EXAMPLES[w.word].vi)}</div>
+                  </div>`
+                : ''
+            }
             ${w.note ? `<div class="word-note">ⓘ ${escapeHtml(w.note)}</div>` : ''}
             <div class="word-meta">
               <span>Cụm ${w.clusterCode} · ${escapeHtml(w.clusterTitle)}</span>
@@ -597,6 +629,14 @@
         renderListMode();
       });
     });
+
+    const exBtn = document.getElementById('toggleExamplesBtn');
+    if (exBtn) {
+      exBtn.addEventListener('click', () => {
+        state.showExamples = !state.showExamples;
+        renderListMode();
+      });
+    }
 
     const hideMeaningBtn = document.getElementById('toggleHideMeaningBtn');
     if (hideMeaningBtn) {
@@ -755,6 +795,14 @@
                     : `<div class="fc-word">${escapeHtml(card.word)}</div>
                        <div class="fc-sub">${renderMeaningHtml(card, true)}</div>`
                 }
+                ${
+                  typeof WORD_EXAMPLES !== 'undefined' && WORD_EXAMPLES[card.word]
+                    ? `<div class="word-example" style="margin-top:12px;text-align:left;">
+                        <div>${escapeHtml(WORD_EXAMPLES[card.word].en).replace('___', `<strong>${escapeHtml(card.word)}</strong>`)}</div>
+                        <div class="word-example-vi">${escapeHtml(WORD_EXAMPLES[card.word].vi)}</div>
+                      </div>`
+                    : ''
+                }
                 ${card.note ? `<div class="word-note" style="margin-top:10px;">ⓘ ${escapeHtml(card.note)}</div>` : ''}
               </div>
               <div class="fc-hint">Cụm ${card.clusterCode} · Nhóm ${card.groupNumber}${(card.parts || []).length ? ` · ${(card.parts || []).join(' & ')}` : ''}</div>
@@ -895,9 +943,23 @@
     const distractorSource = scopePool.length >= 4 ? scopePool : ALL_WORDS;
 
     state.quizQuestions = chosen.map((target) => {
-      const others = shuffle(
-        distractorSource.filter((w) => w.id !== target.id && w.meaning !== target.meaning)
-      ).slice(0, 3);
+      // In context-cloze mode, prefer distractors sharing at least one POS tag for realistic choices
+      let candidates = distractorSource.filter(
+        (w) => w.id !== target.id && w.meaning !== target.meaning
+      );
+      let others = [];
+      if (state.quizDirection === 'context-cloze') {
+        const targetPos = new Set(target.posList || [target.pos]);
+        const samePos = shuffle(
+          candidates.filter((w) => (w.posList || [w.pos]).some((p) => targetPos.has(p)))
+        );
+        const diffPos = shuffle(
+          candidates.filter((w) => !(w.posList || [w.pos]).some((p) => targetPos.has(p)))
+        );
+        others = [...samePos, ...diffPos].slice(0, 3);
+      } else {
+        others = shuffle(candidates).slice(0, 3);
+      }
       const options = shuffle([target, ...others]);
       return {
         target,
@@ -925,10 +987,16 @@
         </div>
         <div class="control-actions">
           <select id="quizDirSelect" class="select-input">
+            <option value="context-cloze" ${state.quizDirection === 'context-cloze' ? 'selected' : ''}>📖 Điền vào câu ví dụ (Ngữ cảnh)</option>
             <option value="en-vi" ${state.quizDirection === 'en-vi' ? 'selected' : ''}>Anh → Nghĩa Việt</option>
             <option value="vi-en" ${state.quizDirection === 'vi-en' ? 'selected' : ''}>Nghĩa Việt → Từ Anh</option>
             <option value="audio-vi" ${state.quizDirection === 'audio-vi' ? 'selected' : ''}>Nghe âm → Nghĩa Việt</option>
           </select>
+          ${
+            state.quizDirection === 'context-cloze'
+              ? `<button class="chip-btn ${state.quizShowViHint ? 'active' : ''}" id="quizViHintToggleBtn">💡 Dịch gợi ý</button>`
+              : ''
+          }
           <select id="quizLimitSelect" class="select-input">
             <option value="10" ${state.quizLimit === 10 ? 'selected' : ''}>10 câu</option>
             <option value="20" ${state.quizLimit === 20 ? 'selected' : ''}>20 câu</option>
@@ -1000,7 +1068,27 @@
     const pct = Math.round(((state.quizIndex + 1) / state.quizQuestions.length) * 100);
 
     let promptHtml = '';
-    if (state.quizDirection === 'en-vi') {
+    const exObj = typeof WORD_EXAMPLES !== 'undefined' ? WORD_EXAMPLES[q.target.word] : null;
+    if (state.quizDirection === 'context-cloze' && exObj) {
+      const blankDisplay = state.quizAnswered
+        ? `<span class="quiz-blank solved">${escapeHtml(q.target.word)}</span>`
+        : `<span class="quiz-blank">________</span>`;
+      const sentenceHtml = escapeHtml(exObj.en).replace('___', blankDisplay);
+      promptHtml = `
+        <div style="width:100%;">
+          <div style="margin-bottom:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            ${renderPosBadges(q.target)}
+            <button class="icon-btn" id="quizSpeakSentenceBtn" title="Nghe câu ví dụ">🔊</button>
+          </div>
+          <div class="quiz-sentence-box">${sentenceHtml}</div>
+          ${
+            state.quizShowViHint || state.quizAnswered
+              ? `<div class="quiz-vi-hint">🇻🇳 ${escapeHtml(exObj.vi)}</div>`
+              : ''
+          }
+        </div>
+      `;
+    } else if (state.quizDirection === 'en-vi') {
       promptHtml = `
         <span>${escapeHtml(q.target.word)}</span>
         ${renderPosBadges(q.target)}
@@ -1025,11 +1113,12 @@
           if (idx === q.correctIdx) cls = 'correct';
           else if (idx === state.quizSelectedIdx) cls = 'wrong';
         }
-        const label = state.quizDirection === 'vi-en' ? opt.word : opt.meaning;
+        const showWord = state.quizDirection === 'vi-en' || state.quizDirection === 'context-cloze';
+        const label = showWord ? opt.word : opt.meaning;
         return `
           <button class="quiz-option ${cls}" data-opt-idx="${idx}" ${state.quizAnswered ? 'disabled' : ''}>
             <span class="opt-key">${idx + 1}</span>
-            <span>${escapeHtml(label)}</span>
+            <span>${escapeHtml(label)}${state.quizAnswered && showWord ? ` <span style="font-size:12.5px;opacity:0.78;">— ${escapeHtml(opt.meaning)}</span>` : ''}</span>
           </button>
         `;
       })
@@ -1126,6 +1215,11 @@
       renderQuizMode();
     });
 
+    document.getElementById('quizViHintToggleBtn')?.addEventListener('click', () => {
+      state.quizShowViHint = !state.quizShowViHint;
+      renderQuizMode();
+    });
+
     document.getElementById('quizLimitSelect')?.addEventListener('change', (e) => {
       state.quizLimit = Number(e.target.value);
       initQuiz();
@@ -1151,6 +1245,15 @@
     const q = state.quizQuestions[state.quizIndex];
     if (q) {
       document.getElementById('quizSpeakBtn')?.addEventListener('click', () => speakWord(q.target.word));
+      document.getElementById('quizSpeakSentenceBtn')?.addEventListener('click', () => {
+        const ex = typeof WORD_EXAMPLES !== 'undefined' ? WORD_EXAMPLES[q.target.word] : null;
+        if (ex) {
+          const spoken = state.quizAnswered
+            ? ex.en.replace('___', q.target.word)
+            : ex.en.replace('___', 'blank');
+          speakWord(spoken);
+        }
+      });
     }
 
     document.querySelectorAll('[data-opt-idx]').forEach((btn) => {
@@ -1604,12 +1707,323 @@
   }
 
   // =========================================================================
+  // MODE 6: CLOZE PASSAGE (ĐOẠN VĂN ĐIỀN TỪ NGỮ CẢNH)
+  // =========================================================================
+  function getAvailablePassages() {
+    const all = typeof CLOZE_PASSAGES !== 'undefined' ? CLOZE_PASSAGES : [];
+    if (state.scopeType === 'cluster') {
+      return all.filter((p) => p.clusterId === state.scopeId);
+    }
+    if (state.scopeType === 'group') {
+      const g = GROUP_MAP.get(state.scopeId);
+      const cids = new Set((g?.clusters || []).map((c) => c.id));
+      return all.filter((p) => cids.has(p.clusterId));
+    }
+    return all;
+  }
+
+  function initClozePassage(passageId) {
+    const all = typeof CLOZE_PASSAGES !== 'undefined' ? CLOZE_PASSAGES : [];
+    const scoped = getAvailablePassages();
+    const list = scoped.length ? scoped : all;
+    if (!list.length) return;
+
+    let passage = list.find((p) => p.id === passageId) || list[0];
+    state.clozePassageId = passage.id;
+    state.clozeSelections = new Array(passage.answers.length).fill(null);
+    state.clozeActiveSlot = 0;
+    state.clozeChecked = false;
+
+    const cluster = CLUSTER_MAP.get(passage.clusterId);
+    const answerSet = new Set(passage.answers);
+    let bank = passage.answers.slice();
+
+    if (state.clozeAddDistractors && cluster) {
+      const extras = shuffle(
+        cluster.words.map((w) => w.word).filter((w) => !answerSet.has(w))
+      ).slice(0, 3);
+      bank = bank.concat(extras);
+    }
+    state.clozeBankWords = shuffle(bank);
+  }
+
+  function getWordMeta(wordStr, clusterId) {
+    const cl = CLUSTER_MAP.get(clusterId);
+    if (cl) {
+      const found = cl.words.find((w) => w.word === wordStr);
+      if (found) return found;
+    }
+    return ALL_WORDS.find((w) => w.word === wordStr) || { word: wordStr, pos: '', meaning: '' };
+  }
+
+  function renderClozeMode() {
+    const all = typeof CLOZE_PASSAGES !== 'undefined' ? CLOZE_PASSAGES : [];
+    const scoped = getAvailablePassages();
+    const list = scoped.length ? scoped : all;
+
+    if (!list.length) {
+      els.workspaceContent.innerHTML = `
+        <div class="empty-state">
+          <h3>Chưa có đoạn văn điền từ nào</h3>
+        </div>
+      `;
+      return;
+    }
+
+    let passage = list.find((p) => p.id === state.clozePassageId);
+    if (!passage) {
+      initClozePassage(list[0].id);
+      passage = list[0];
+    }
+    if (state.clozeSelections.length !== passage.answers.length) {
+      initClozePassage(passage.id);
+    }
+
+    const currentIdx = list.findIndex((p) => p.id === passage.id);
+    const cluster = CLUSTER_MAP.get(passage.clusterId);
+    const filledCount = state.clozeSelections.filter(Boolean).length;
+
+    // Build selector options
+    const selectorHtml = VOCAB_DATA.map((g) => {
+      const gPassages = all.filter((p) => {
+        const cl = CLUSTER_MAP.get(p.clusterId);
+        return cl && cl.groupId === g.id && list.some((lp) => lp.id === p.id);
+      });
+      if (!gPassages.length) return '';
+      return `
+        <optgroup label="Nhóm ${g.number}: ${escapeHtml(g.titleVi)}">
+          ${gPassages
+            .map((p) => {
+              const cl = CLUSTER_MAP.get(p.clusterId);
+              return `<option value="${p.id}" ${p.id === passage.id ? 'selected' : ''}>Cụm ${cl.code} · ${escapeHtml(p.title)} (${p.answers.length} chỗ trống)</option>`;
+            })
+            .join('')}
+        </optgroup>
+      `;
+    }).join('');
+
+    // Build passage HTML with clickable slots
+    let correctCount = 0;
+    const passageHtml = escapeHtml(passage.text).replace(/\{\{(\d+)\}\}/g, (_, idxStr) => {
+      const i = Number(idxStr);
+      const chosen = state.clozeSelections[i];
+      const expected = passage.answers[i];
+      const isRight = state.clozeChecked && chosen === expected;
+      if (isRight) correctCount++;
+
+      let cls = 'cloze-slot';
+      if (state.clozeChecked) {
+        cls += isRight ? ' correct' : ' wrong';
+      } else if (i === state.clozeActiveSlot) {
+        cls += ' active';
+      } else if (chosen) {
+        cls += ' filled';
+      }
+
+      const label = chosen ? escapeHtml(chosen) : `___`;
+      const correctionHtml =
+        state.clozeChecked && !isRight
+          ? `<span class="cloze-correction">✓ ${escapeHtml(expected)}</span>`
+          : '';
+
+      return `<button type="button" class="${cls}" data-cloze-slot="${i}" title="${
+        chosen ? 'Nhấn để chọn hoặc xóa từ' : 'Nhấn để chọn chỗ trống này'
+      }"><span class="cloze-slot-num">${i + 1}</span><span>${label}</span></button>${correctionHtml}`;
+    });
+
+    // Count how many times each word in bank is used
+    const usedWordSet = new Set(state.clozeSelections.filter(Boolean));
+
+    const bankHtml = state.clozeBankWords
+      .map((wStr) => {
+        const isUsed = usedWordSet.has(wStr);
+        const meta = getWordMeta(wStr, passage.clusterId);
+        return `
+          <button type="button" class="word-bank-pill ${isUsed ? 'used' : ''}" data-bank-word="${escapeHtml(wStr)}" ${
+            state.clozeChecked || isUsed ? 'disabled' : ''
+          }>
+            <span style="display:inline-flex;align-items:center;gap:6px;">
+              <span>${escapeHtml(wStr)}</span>
+              ${state.clozeShowHints ? renderPosBadges(meta) : ''}
+            </span>
+            ${
+              state.clozeShowHints
+                ? `<span class="word-bank-hint">${escapeHtml(meta.meaning)}</span>`
+                : ''
+            }
+          </button>
+        `;
+      })
+      .join('');
+
+    els.workspaceContent.innerHTML = `
+      <div class="controls-row">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <select id="clozePassageSelect" class="select-input" aria-label="Chọn đoạn văn">${selectorHtml}</select>
+          <button class="btn" id="clozePrevBtn" ${currentIdx <= 0 ? 'disabled' : ''}>← Trước</button>
+          <button class="btn" id="clozeNextBtn" ${currentIdx >= list.length - 1 ? 'disabled' : ''}>Đoạn tiếp →</button>
+        </div>
+        <div class="control-actions">
+          <button class="chip-btn ${state.clozeShowHints ? 'active' : ''}" id="clozeHintToggleBtn">💡 Gợi ý nghĩa / từ loại</button>
+          <button class="chip-btn ${state.clozeAddDistractors ? 'active' : ''}" id="clozeDistractorToggleBtn">🎯 +3 từ nhiễu</button>
+        </div>
+      </div>
+
+      <div class="cloze-layout">
+        <div class="cloze-card">
+          <div class="cloze-header">
+            <div>
+              <div class="prompt-banner-label">📖 Cụm ${cluster ? cluster.code : ''} · ${cluster ? escapeHtml(cluster.title) : ''}</div>
+              <h3 class="cloze-title">${escapeHtml(passage.title)}</h3>
+            </div>
+            <span class="stat-chip">${
+              state.clozeChecked
+                ? `Kết quả: ${correctCount} / ${passage.answers.length} đúng`
+                : `Đã điền ${filledCount} / ${passage.answers.length}`
+            }</span>
+          </div>
+
+          <div class="cloze-passage">${passageHtml}</div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+            ${
+              !state.clozeChecked
+                ? `<button class="btn btn-primary" id="clozeCheckBtn" ${filledCount === 0 ? 'disabled' : ''}>✅ Kiểm tra đáp án</button>
+                   <button class="btn" id="clozeResetBtn">↻ Xóa hết</button>`
+                : `<button class="btn btn-primary" id="clozeRetryBtn">↻ Làm lại đoạn này</button>
+                   <button class="btn" id="clozeSpeakAllBtn">🔊 Nghe cả đoạn văn</button>
+                   ${
+                     currentIdx < list.length - 1
+                       ? `<button class="btn btn-success" id="clozeNextAfterCheckBtn">Đoạn tiếp theo →</button>`
+                       : ''
+                   }`
+            }
+          </div>
+
+          ${
+            state.clozeChecked
+              ? `<div class="cloze-translation">
+                  <div style="font-weight:700;color:var(--text);margin-bottom:4px;">🇻🇳 Dịch nghĩa đoạn văn:</div>
+                  <div>${escapeHtml(passage.translation)}</div>
+                </div>`
+              : `<div style="margin-top:14px;font-size:12.5px;color:var(--text-muted);">
+                  Mẹo: Chọn một chỗ trống (đang sáng viền xanh) rồi nhấn vào từ phù hợp trong danh sách Vocab bên cạnh. Nhấn vào ô đã điền để gỡ từ ra.
+                </div>`
+          }
+        </div>
+
+        <aside class="cloze-card">
+          <div style="font-weight:700;font-size:15px;">Danh sách Vocab cần ghép (${state.clozeBankWords.length})</div>
+          <div style="font-size:12.5px;color:var(--text-muted);margin-top:2px;">
+            ${state.clozeChecked ? 'Nhấn vào ô hoặc làm lại để luyện tiếp' : `Đang chọn chỗ trống #${state.clozeActiveSlot + 1}`}
+          </div>
+          <div class="word-bank-grid">${bankHtml}</div>
+        </aside>
+      </div>
+    `;
+
+    bindClozeEvents(list, passage, currentIdx);
+  }
+
+  function bindClozeEvents(list, passage, currentIdx) {
+    document.getElementById('clozePassageSelect')?.addEventListener('change', (e) => {
+      initClozePassage(e.target.value);
+      renderClozeMode();
+    });
+
+    document.getElementById('clozePrevBtn')?.addEventListener('click', () => {
+      if (currentIdx > 0) {
+        initClozePassage(list[currentIdx - 1].id);
+        renderClozeMode();
+      }
+    });
+
+    const goNext = () => {
+      if (currentIdx < list.length - 1) {
+        initClozePassage(list[currentIdx + 1].id);
+        renderClozeMode();
+      }
+    };
+
+    document.getElementById('clozeNextBtn')?.addEventListener('click', goNext);
+    document.getElementById('clozeNextAfterCheckBtn')?.addEventListener('click', goNext);
+
+    document.getElementById('clozeHintToggleBtn')?.addEventListener('click', () => {
+      state.clozeShowHints = !state.clozeShowHints;
+      renderClozeMode();
+    });
+
+    document.getElementById('clozeDistractorToggleBtn')?.addEventListener('click', () => {
+      state.clozeAddDistractors = !state.clozeAddDistractors;
+      initClozePassage(passage.id);
+      renderClozeMode();
+    });
+
+    // Click slot to focus or clear if already filled
+    document.querySelectorAll('[data-cloze-slot]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (state.clozeChecked) return;
+        const idx = Number(btn.dataset.clozeSlot);
+        if (state.clozeSelections[idx] !== null) {
+          state.clozeSelections[idx] = null;
+          state.clozeActiveSlot = idx;
+        } else {
+          state.clozeActiveSlot = idx;
+        }
+        renderClozeMode();
+      });
+    });
+
+    // Click word in bank to place into active slot
+    document.querySelectorAll('[data-bank-word]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (state.clozeChecked) return;
+        const word = btn.dataset.bankWord;
+        const slotIdx =
+          state.clozeActiveSlot >= 0 && state.clozeActiveSlot < passage.answers.length
+            ? state.clozeActiveSlot
+            : state.clozeSelections.findIndex((x) => x === null);
+        if (slotIdx === -1) return;
+
+        state.clozeSelections[slotIdx] = word;
+        // Move active slot to next empty slot
+        const nextEmpty = state.clozeSelections.findIndex((x, i) => i > slotIdx && x === null);
+        const anyEmpty = state.clozeSelections.findIndex((x) => x === null);
+        state.clozeActiveSlot = nextEmpty !== -1 ? nextEmpty : anyEmpty !== -1 ? anyEmpty : slotIdx;
+        renderClozeMode();
+      });
+    });
+
+    document.getElementById('clozeCheckBtn')?.addEventListener('click', () => {
+      state.clozeChecked = true;
+      renderClozeMode();
+    });
+
+    document.getElementById('clozeResetBtn')?.addEventListener('click', () => {
+      state.clozeSelections = new Array(passage.answers.length).fill(null);
+      state.clozeActiveSlot = 0;
+      renderClozeMode();
+    });
+
+    document.getElementById('clozeRetryBtn')?.addEventListener('click', () => {
+      initClozePassage(passage.id);
+      renderClozeMode();
+    });
+
+    document.getElementById('clozeSpeakAllBtn')?.addEventListener('click', () => {
+      const fullText = passage.text.replace(/\{\{(\d+)\}\}/g, (_, i) => passage.answers[Number(i)]);
+      speakWord(fullText);
+    });
+  }
+
+  // =========================================================================
   // MAIN RENDER & GLOBAL EVENTS
   // =========================================================================
   function renderWorkspace() {
     if (state.mode === 'list') renderListMode();
     else if (state.mode === 'flashcards') renderFlashcardsMode();
     else if (state.mode === 'quiz') renderQuizMode();
+    else if (state.mode === 'cloze') renderClozeMode();
     else if (state.mode === 'typing') renderTypingMode();
     else if (state.mode === 'writing') renderWritingMode();
   }
